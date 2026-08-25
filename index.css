@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+body {
+  @apply bg-mk-bg text-white font-body;
+  /* One continuous circuit trunk running down the left edge, branching
+     rightward — tiles vertically only so it reads as a single unbroken
+     structure starting from one side, not an all-over grid pattern. */
+  background-image: url('/circuit.svg');
+  background-repeat: repeat-y;
+  background-position: left top;
+  background-size: 320px 1600px;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #0a0906; }
+::-webkit-scrollbar-thumb { background: #8a7128; border-radius: 4px; }
+
+:focus-visible {
+  outline: 2px solid #d4af37;
+  outline-offset: 2px;
+}
+
+.panel {
+  @apply bg-mk-panel border border-mk-line rounded-xl;
+}
+
+.gold-btn {
+  @apply bg-gradient-to-b from-mk-goldLight to-mk-gold text-mk-bg font-semibold rounded-lg
+         hover:from-mk-gold hover:to-mk-goldDim transition-colors;
+}
+
+.pill {
+  @apply px-4 py-1.5 rounded-full border border-mk-line text-sm font-medium whitespace-nowrap
+         text-white/80 hover:text-mk-gold transition-colors;
+}
+.pill-active {
+  @apply bg-mk-gold text-mk-bg border-mk-gold;
+}
+
+.input {
+  @apply w-full bg-black/60 border border-mk-line rounded-lg px-3 py-2 text-sm outline-none focus:border-mk-gold;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}

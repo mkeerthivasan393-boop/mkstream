@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="1600" viewBox="0 0 320 1600">
+  <!--
+    One continuous circuit "trunk" running down the left edge of the page,
+    with branches breaking off to the right at varying lengths — designed
+    to tile only vertically (background-repeat-y) so it reads as a single
+    unbroken structure for the whole page height, starting from one side,
+    instead of a busy all-over grid.
+  -->
+  <g fill="none" stroke="#d4af37" stroke-width="2" stroke-linecap="round" opacity="0.16">
+    <!-- main vertical trunk -->
+    <path d="M24 0 V1600" stroke-width="2.5" opacity="1" />
+
+    <!-- branch 1 -->
+    <path d="M24 60 H90 L110 80 H240" />
+    <circle cx="90" cy="60" r="3.5" fill="#d4af37" />
+    <circle cx="240" cy="80" r="3.5" fill="#d4af37" />
+
+    <!-- branch 2 -->
+    <path d="M24 180 H60 L80 200 V260 L100 280 H190" />
+    <circle cx="60" cy="180" r="3.5" fill="#d4af37" />
+    <circle cx="190" cy="280" r="3.5" fill="#d4af37" />
+
+    <!-- branch 3, short -->
+    <path d="M24 340 H130" />
+    <circle cx="130" cy="340" r="3.5" fill="#d4af37" />
+
+    <!-- branch 4 -->
+    <path d="M24 430 H70 L90 450 H160 L180 470 H300" />
+    <circle cx="70" cy="430" r="3.5" fill="#d4af37" />
+    <circle cx="160" cy="450" r="3.5" fill="#d4af37" />
+    <circle cx="300" cy="470" r="3.5" fill="#d4af37" />
+
+    <!-- branch 5 -->
+    <path d="M24 560 H45 L65 580 V640" />
+    <circle cx="45" cy="560" r="3.5" fill="#d4af37" />
+
+    <!-- branch 6, long -->
+    <path d="M24 700 H110 L130 720 H210 L230 740 H310" />
+    <circle cx="110" cy="700" r="3.5" fill="#d4af37" />
+    <circle cx="210" cy="720" r="3.5" fill="#d4af37" />
+
+    <!-- branch 7 -->
+    <path d="M24 830 H80" />
+    <circle cx="80" cy="830" r="3.5" fill="#d4af37" />
+
+    <!-- branch 8 -->
+    <path d="M24 920 H55 L75 940 V1000 L95 1020 H200" />
+    <circle cx="55" cy="920" r="3.5" fill="#d4af37" />
+    <circle cx="200" cy="1020" r="3.5" fill="#d4af37" />
+
+    <!-- branch 9 -->
+    <path d="M24 1100 H150 L170 1120 H260" />
+    <circle cx="150" cy="1100" r="3.5" fill="#d4af37" />
+    <circle cx="260" cy="1120" r="3.5" fill="#d4af37" />
+
+    <!-- branch 10, short -->
+    <path d="M24 1220 H100" />
+    <circle cx="100" cy="1220" r="3.5" fill="#d4af37" />
+
+    <!-- branch 11 -->
+    <path d="M24 1330 H60 L80 1350 V1410 L100 1430 H220" />
+    <circle cx="60" cy="1330" r="3.5" fill="#d4af37" />
+    <circle cx="220" cy="1430" r="3.5" fill="#d4af37" />
+
+    <!-- branch 12, closes out toward the tile seam so the next repeat lines up -->
+    <path d="M24 1520 H140 L160 1540 H280" />
+    <circle cx="140" cy="1520" r="3.5" fill="#d4af37" />
+    <circle cx="280" cy="1540" r="3.5" fill="#d4af37" />
+  </g>
+</svg>

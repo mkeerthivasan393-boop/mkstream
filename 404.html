@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MK Stream</title>
+    <script>
+      // GitHub Pages is a static file host — it has no server-side rewrite,
+      // so a direct/deep link like /admin/login normally hits a real 404
+      // instead of loading the app. This is the standard SPA-on-GitHub-Pages
+      // redirect trick: stash the intended path in the URL's query string,
+      // bounce to the real index.html at the site root, and a matching
+      // script there restores the original path before the router mounts.
+      // pathSegmentsToKeep = 1 because a GitHub Pages *project* site
+      // (https://<user>.github.io/<repo>/) always has exactly one segment
+      // — the repo name — that must stay in the base path.
+      var pathSegmentsToKeep = 1;
+      var l = window.location;
+      var segments = l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep);
+      var base = segments.join('/') || '/';
+      l.replace(
+        base + '/?/' +
+          l.pathname.slice(base.length).replace(/&/g, '~and~') +
+          (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+          l.hash
+      );
+    </script>
+  </head>
+  <body></body>
+</html>
